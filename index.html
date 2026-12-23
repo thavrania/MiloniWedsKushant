@@ -112,7 +112,7 @@
                     <path d="M12 5v14"></path>
                     <path d="m19 12-7 7-7-7"></path>
                 </svg></button>
-        </header><audio loop preload=metadata class=sf-hidden></audio><button id=background-audio
+        </header><audio id=bg-music src="assets/Sajna-DarshanRaval-song.mp3" loop preload=none></audio><button id=background-audio
             class="fixed right-5 bottom-5 z-[60] flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border-[1.5px] border-[var(--gold)] bg-[rgba(255,250,243,0.94)] text-[var(--maroon)] shadow-[0_8px_24px_rgba(61,12,20,0.2)] backdrop-blur-[8px] transition-[transform,opacity,background] duration-250 hover:scale-[1.07] hover:bg-white"
             type=button aria-pressed=false aria-label="Turn music on"><span
                 class="absolute -inset-1 rounded-full border border-dashed border-[rgba(184,134,47,0.65)] [animation:v46-spin_12s_linear_infinite] opacity-35 [animation-play-state:paused]"
@@ -957,11 +957,8 @@ at the wedding celebration of</p><img
                 </header>
                 <div class="v46-gallery__viewer is-visible">
                     <div class=v46-gallery__frame tabindex=0 role=button
-                        aria-label="Photo 4 of 4: The beginning of forever. Open full screen">
-                        <div class=v46-gallery__window><img id=gallery-photo-04 class=v46-gallery__photo
-                                src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="736" height="1308"><rect fill-opacity="0"/></svg>'
-                                alt="The beginning of forever" draggable=false decoding=async loading=lazy
-                                style="object-position:38% 50%;content:var(--sf-img-29)!important"></div><img
+                        aria-label="Photo gallery. Use left and right arrow keys to change photo">
+                        <div class=v46-gallery__window><img class="v46-gallery__photo" src="assets/gallery-photo-01.jpg" alt="A tender embrace" draggable=false decoding=async style="object-position:50% 40%"><img class="v46-gallery__photo" src="assets/gallery-photo-02.jpg" alt="Sailing into the sunset" draggable=false decoding=async style="object-position:50% 42%"><img class="v46-gallery__photo" src="assets/gallery-photo-03.jpg" alt="On the palace steps" draggable=false decoding=async style="object-position:50% 62%"><img class="v46-gallery__photo is-on" src="assets/gallery-photo-04.jpg" alt="The beginning of forever" draggable=false decoding=async style="object-position:50% 35%"></div><img
                             class=v46-gallery__art src=assets/gallery-art.webp alt loading=lazy draggable=false>
                         <div class=v46-gallery__kalira aria-hidden=true><img src="assets/gallery-kalira.webp" alt
                                 loading=lazy></div>
@@ -978,8 +975,7 @@ at the wedding celebration of</p><img
                             <path d="m9 18 6-6-6-6"></path>
                         </svg></button>
                 </div>
-                <p id=gallery-caption-04 class=v46-gallery__caption><span class>On the palace steps</span><span
-                        class=is-on>The beginning of forever</span>
+                <p id=gallery-caption-04 class=v46-gallery__caption><span>A tender embrace</span><span>Sailing into the sunset</span><span>On the palace steps</span><span class=is-on>The beginning of forever</span></p>
                 <div class=v46-gallery__dots aria-label="Choose a photo"><button class=v46-gallery__dot type=button
                         aria-label="Photo 1 of 4"><i></i></button><button class=v46-gallery__dot type=button
                         aria-label="Photo 2 of 4"><i></i></button><button class=v46-gallery__dot type=button
@@ -993,7 +989,7 @@ at the wedding celebration of</p><img
                             alt loading=lazy style=content:var(--sf-img-33)!important></button><button
                         class=v46-gallery__thumb type=button aria-label="Show photo 2: Sailing into the sunset"><span
                             class=v46-gallery__thumb-window><img src=assets/gallery-photo-02.jpg alt draggable=false
-                                decoding=async loading=lazy style="object-position:50% 55%"></span><img
+                                decoding=async loading=lazy style="object-position:50% 42%"></span><img
                             class=v46-gallery__thumb-art
                             src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="270" height="360"><rect fill-opacity="0"/></svg>'
                             alt loading=lazy style=content:var(--sf-img-33)!important></button><button
@@ -1004,10 +1000,7 @@ at the wedding celebration of</p><img
                             src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="270" height="360"><rect fill-opacity="0"/></svg>'
                             alt loading=lazy style=content:var(--sf-img-33)!important></button><button
                         class="v46-gallery__thumb is-on" type=button aria-label="Show photo 4: The beginning of forever"
-                        aria-current=true><span class=v46-gallery__thumb-window><img
-                                src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="736" height="1308"><rect fill-opacity="0"/></svg>'
-                                alt draggable=false decoding=async loading=lazy
-                                style="object-position:38% 50%;content:var(--sf-img-29)!important"></span><img
+                        aria-current=true><span class=v46-gallery__thumb-window><img src="assets/gallery-photo-04.jpg" alt draggable=false decoding=async loading=lazy style="object-position:50% 35%"></span><img
                             class=v46-gallery__thumb-art
                             src='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="270" height="360"><rect fill-opacity="0"/></svg>'
                             alt loading=lazy style=content:var(--sf-img-33)!important></button></div>
@@ -1159,4 +1152,26 @@ function rub(e){if(!down||done)return;var p=pt(e),R=Math.max(14,c.offsetHeight*.
 function check(){var a=x.getImageData(0,0,c.width,c.height).data,t=0,n=0;for(var i=3;i<a.length;i+=16){n++;if(a[i]<20)t++}if(t/n>.45){done=true;c.classList.add('is-done');setTimeout(function(){c.remove()},700)}}
 c.addEventListener('pointerdown',function(e){down=true;last=null;c.setPointerCapture(e.pointerId);rub(e)});c.addEventListener('pointermove',rub);['pointerup','pointercancel'].forEach(function(t){c.addEventListener(t,function(){down=false;last=null})});
 paint();addEventListener('load',paint);addEventListener('resize',paint);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(paint)})();</script>
+<script>(function(){var a=document.getElementById('bg-music'),b=document.getElementById('background-audio');if(!a||!b)return;var ring=b.querySelector('span'),slash=b.querySelector('.lucide-slash'),userOff=false,hidden=false;a.volume=.6;
+function ui(on){b.setAttribute('aria-pressed',on?'true':'false');b.setAttribute('aria-label',on?'Turn music off':'Turn music on');if(slash)slash.style.opacity=on?'0':'1';if(ring)ring.style.animationPlayState=on?'running':'paused'}
+function play(){var p=a.play();if(p&&p.catch)p.catch(function(){ui(false)})}
+a.addEventListener('play',function(){ui(true)});a.addEventListener('pause',function(){ui(false)});
+b.addEventListener('click',function(e){e.stopPropagation();if(a.paused){userOff=false;play()}else{userOff=true;a.pause()}});
+function first(e){if(b.contains(e.target))return;document.removeEventListener('pointerdown',first,true);document.removeEventListener('keydown',first,true);if(!userOff&&a.paused)play()}
+document.addEventListener('pointerdown',first,true);document.addEventListener('keydown',first,true);
+document.addEventListener('visibilitychange',function(){if(document.hidden){if(!a.paused){hidden=true;a.pause()}}else if(hidden){hidden=false;if(!userOff)play()}});ui(false)})();</script>
+
+<script>(function(){var g=document.getElementById('gallery');if(!g)return;var ph=g.querySelectorAll('.v46-gallery__photo'),cap=g.querySelectorAll('.v46-gallery__caption span'),dots=g.querySelectorAll('.v46-gallery__dot'),th=g.querySelectorAll('.v46-gallery__thumb'),fr=g.querySelector('.v46-gallery__frame'),n=ph.length,cur=n-1,T=5000,timer=null,paused=false,vis=false;if(n<2)return;
+function set(list,i,attr){for(var k=0;k<list.length;k++){list[k].classList.toggle('is-on',k===i);if(attr){if(k===i)list[k].setAttribute('aria-current','true');else list[k].removeAttribute('aria-current')}}}
+function bar(){for(var k=0;k<dots.length;k++){var b=dots[k].querySelector('i');if(!b)continue;b.style.animation='none';b.offsetWidth;b.style.animation=(k===cur&&!paused&&vis)?'v46-gallery-count '+T+'ms linear forwards':''}}
+function show(i,user){cur=(i+n)%n;set(ph,cur);set(cap,cur);set(dots,cur,true);set(th,cur,true);var t=th[cur];if(t&&t.parentNode.scrollWidth>t.parentNode.clientWidth)t.parentNode.scrollTo({left:t.offsetLeft-t.parentNode.clientWidth/2+t.offsetWidth/2,behavior:'smooth'});restart()}
+function restart(){clearTimeout(timer);bar();if(!paused&&vis)timer=setTimeout(function(){show(cur+1)},T)}
+var pv=g.querySelector('.v46-gallery__arrow--prev'),nx=g.querySelector('.v46-gallery__arrow--next');
+if(pv)pv.addEventListener('click',function(){show(cur-1,1)});if(nx)nx.addEventListener('click',function(){show(cur+1,1)});
+dots.forEach(function(d,k){d.addEventListener('click',function(){show(k,1)})});th.forEach(function(t,k){t.addEventListener('click',function(){show(k,1)})});
+if(fr){fr.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){show(cur-1,1);e.preventDefault()}else if(e.key==='ArrowRight'){show(cur+1,1);e.preventDefault()}});
+var sx=null;fr.addEventListener('pointerdown',function(e){sx=e.clientX});fr.addEventListener('pointerup',function(e){if(sx===null)return;var dx=e.clientX-sx;sx=null;if(Math.abs(dx)>40)show(cur+(dx<0?1:-1),1)});fr.style.touchAction='pan-y';
+fr.addEventListener('mouseenter',function(){paused=true;restart()});fr.addEventListener('mouseleave',function(){paused=false;restart()})}
+if('IntersectionObserver'in window){new IntersectionObserver(function(es){vis=es[0].isIntersecting;restart()}).observe(g)}else{vis=true}
+document.addEventListener('visibilitychange',function(){paused=document.hidden;restart()});show(cur)})();</script>
 
