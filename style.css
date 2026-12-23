@@ -21,3 +21,7 @@
 /* ---- Fit the invitation card to one screen (scale applied by script in index.html) ---- */
 .v46-invitation{min-height:100svh;box-sizing:border-box;padding-block:clamp(16px,4svh,48px);display:flex;flex-direction:column;justify-content:center}
 .v46-invitation__stage{flex:none;transform-origin:50% 0}
+
+/* ---- Ganesh and Shrinathji beside the invocation ---- */
+.v46-invocation{white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:.3em;padding-top:calc(230*var(--u))}
+.v46-deity{height:2.1em;width:auto;flex:none;display:block}
